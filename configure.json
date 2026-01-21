@@ -1,0 +1,14 @@
+{
+    "config": {
+        "GroupMemberCount": {
+            "ChannelID": "1463185218637926453",
+            "ChannelName": "MemberCount",
+            "Enabled": true
+        },
+         "GroupFundsCount": {
+            "ChannelID": "1463388763840319643",
+            "ChannelName": "GroupFunds",
+            "Enabled": true
+        }
+    }
+}
